@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Uai Sôugue conecta clientes, açougues e entregadores em uma experiência simples e segura.">
+        <title>
+            Uai Sôugue | Delivery de Carne
+        </title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style-v3.css">
+        <script src="script.js" defer>
+        </script>
+    </head>
+    <body class="home-page">
+        <a class="skip-link" href="#conteudo-principal">
+            Pular para o conteúdo principal
+        </a>
+        <!-- CABECALHO -->
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="brand" href="indexv3.html" aria-label="Uai Sôugue - início">
+                    <img src="img/LOGO 3 VR.svg" alt="Uai Sôugue">
+                </a>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menu">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav class="main-nav" id="primary-nav" aria-label="Navegação principal">
+                    <a href="page-para-voce.html">
+                        Comprar carne
+                    </a>
+                    <a href="page-parceiros.html">
+                        Para açougues
+                    </a>
+                    <a href="page-entregadores.html">
+                        Para entregadores
+                    </a>
+                    <a href="page-blog.html">
+                        Blog
+                    </a>
+                </nav>
+                <div class="header-actions">
+                    <a class="button button-primary" href="page-parceiros.html">
+                        Portal do parceiro
+                    </a>
+                    <a class="button button-outline" href="page-para-voce.html">
+                        Baixar o app
+                    </a>
+                </div>
+            </div>
+        </header>
+        <main id="conteudo-principal">
+            <!-- HERO -->
+            <section class="section hero page-hero" aria-labelledby="hero-title">
+                <div class="container hero-grid page-hero-grid">
+                    <div class="hero-copy page-hero-copy reveal">
+                        <span class="eyebrow">O delivery de carne de Minas Gerais</span>
+                        <h1 id="hero-title">
+                            Peça carnes dos <em>melhores açougues</em> da sua cidade.
+                        </h1>
+                        <p class="lead">
+                            Compare preços, escolha seus cortes favoritos e receba tudo em casa com rapidez e qualidade.
+                        </p>
+                        <ul class="quick-benefits" aria-label="Vantagens">
+                            <li>
+                                <span class="benefit-symbol" aria-hidden="true">
+                                <img src="img/meat-steak.svg" alt="">
+                                </span>
+                                <div>
+                                    <strong>Carnes&nbsp;frescas</strong><span>e&nbsp;de&nbsp;qualidade</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="benefit-symbol" aria-hidden="true">
+                                <i class="bi bi-truck"></i>
+                                </span>
+                                <div>
+                                    <strong>Entrega&nbsp;rápida</strong><span>e&nbsp;segura</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="benefit-symbol" aria-hidden="true">
+                                <i class="bi bi-shop"></i>
+                                </span>
+                                <div>
+                                    <strong>Melhores&nbsp;açougues</strong><span>em&nbsp;um&nbsp;só&nbsp;lugar</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="benefit-symbol" aria-hidden="true">
+                                <i class="bi bi-coin"></i>
+                                </span>
+                                <div>
+                                    <strong>Preço&nbsp;justo</strong><span>e&nbsp;transparência</span>
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="button-row">
+                            <a class="button button-primary" href="page-para-voce.html">Pedir agora<span aria-hidden="true"></span>
+                            </a>
+                            <a class="button button-outline" href="page-parceiros.html">
+                                Ser açougue parceiro
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-visual page-hero-media reveal" aria-label="Aplicativo Uai Sôugue">
+                        <img class="hero-art hero-background" src="img/hero-background-full-wood-v3.png" alt="Cortes bovinos frescos sobre mesa de madeira">
+                        <img class="hero-phones-layer" src="img/hero-phones-layer-v2.png" alt="Aplicativo Uai Sôugue exibido em dois celulares">
+                    </div>
+                </div>
+            </section>
+
+            <!-- COMO FUNCIONA -->
+            <section class="section section-soft" id="como-funciona" aria-labelledby="como-funciona-title">
+                <div class="container">
+                    <div class="section-heading centered reveal">
+                        <span class="eyebrow">Como funciona</span>
+                        <h2 id="como-funciona-title">
+                            Peça sua carne em <em>4 passos simples</em>
+                        </h2>
+                    </div>
+                    <div class="steps-grid">
+                        <article class="step-card reveal">
+                            <div class="step-icon">
+                                <span>1</span><b aria-hidden="true"><i class="fa-solid fa-shop" style="color: #c5161d;"></i></b>
+                            </div>
+                            <h3>
+                                Escolha seu açougue
+                            </h3>
+                            <p>
+                                Navegue entre os melhores açougues da sua cidade.
+                            </p>
+                        </article>
+                        <article class="step-card reveal">
+                            <div class="step-icon">
+                                <span>2</span><b aria-hidden="true"><i class="fa-solid fa-cart-arrow-down" style="color: #c5161d;"></i></b>
+                            </div>
+                            <h3>
+                                Monte seu pedido
+                            </h3>
+                            <p>
+                                Escolha os cortes que você precisa com praticidade.
+                            </p>
+                        </article>
+                        <article class="step-card reveal">
+                            <div class="step-icon">
+                                <span>3</span><b aria-hidden="true"><i class="fa-solid fa-motorcycle" style="color: #c5161d;"></i></b>
+                            </div>
+                            <h3>
+                                Receba em casa
+                            </h3>
+                            <p>
+                                Entregamos rápido, com segurança e qualidade.
+                            </p>
+                        </article>
+                        <article class="step-card reveal">
+                            <div class="step-icon">
+                                <span>4</span><b aria-hidden="true"><i class="fa-solid fa-heart" style="color:#c5161d;"></i></b>
+                            </div>
+                            <h3>
+                                Aproveite
+                            </h3>
+                            <p>
+                                Mais tempo com quem importa para você.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <!-- ECOSSISTEMA -->
+            <section class="section ecosystem" aria-labelledby="ecossistema-title">
+                <img class="ecosystem-watermark" src="img/simbolo-vr.svg" alt="" aria-hidden="true">
+                <div class="container ecosystem-layout">
+                    <div class="ecosystem-copy reveal">
+                        <span class="eyebrow eyebrow-light">Um ecossistema completo</span>
+                        <h2 id="ecossistema-title">
+                            Uma solução para quem compra, vende e entrega carne.
+                        </h2>
+                        <a class="button button-light" href="#solucoes">
+                            Saiba mais sobre o ecossistema <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                    <div class="ecosystem-cards" id="solucoes">
+                        <a class="persona-card reveal" href="page-para-voce.html">
+                            <div>
+                                <h3>
+                                    Para quem compra
+                                </h3>
+                                <p>
+                                    Mais praticidade, variedade e preços justos para o seu dia a dia.
+                                </p>
+                            </div>
+                            <figure>
+                                <img class="persona-bg" src="img/fundo_dona.png" alt="">
+                                <img class="persona-cutout" src="img/dona_de_casa.png" alt="Cliente usando o aplicativo">
+                            </figure>
+                        </a>
+                        <a class="persona-card reveal" href="page-parceiros.html">
+                            <div>
+                                <h3>
+                                    Para açougues
+                                </h3>
+                                <p>
+                                    Mais visibilidade, mais pedidos e gestão fácil do seu negócio.
+                                </p>
+                            </div>
+                            <figure>
+                                <img class="persona-bg" src="img/fundo_acougueiro.png" alt="">
+                                <img class="persona-cutout" src="img/acougueiro.png" alt="Açougueiro parceiro">
+                            </figure>
+                        </a>
+                        <a class="persona-card reveal" href="page-entregadores.html">
+                            <div>
+                                <h3>
+                                    Para entregadores
+                                </h3>
+                                <p>
+                                    Mais oportunidades de entrega e mais ganhos para você.
+                                </p>
+                            </div>
+                            <figure>
+                                <img class="persona-bg" src="img/fundo_entregador.png" alt="">
+                                <img class="persona-cutout" src="img/entregador_sem_fundo.png" alt="Entregador parceiro">
+                            </figure>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!-- SOBRE E BENEFICIOS -->
+            <section class="section" id="sobre" aria-labelledby="sobre-title">
+                <div class="container split-layout">
+                    <div class="content-column reveal">
+                        <span class="eyebrow">Por que escolher a Uai Sôugue</span>
+                        <h2 id="sobre-title">
+                            Mais que um app, uma <em>experiência completa.</em>
+                        </h2>
+                        <div class="feature-grid">
+                            <article>
+                                <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8.8C6.8 5.9 9.6 4.3 13 4.3c4.4 0 7.4 2.8 7.4 6.5 0 4.5-4.5 8.6-9.8 8.6-4.3 0-7.2-2.2-7.2-5.7 0-1.9.6-3.5 1.6-4.9Z"/><path d="M7.2 9.1c1.4-1.5 3.2-2.3 5.3-2.3 3 0 5.2 1.7 5.2 4.2 0 3.2-3.3 5.9-7 5.9-2.8 0-4.7-1.4-4.7-3.5"/><circle cx="13.7" cy="10" r="1.6"/></svg></span>
+                                <div>
+                                    <h3>
+                                        Carnes de qualidade
+                                    </h3>
+                                    <p>
+                                        Apenas açougues parceiros selecionados com rigor.
+                                    </p>
+                                </div>
+                            </article>
+                            <article>
+                                <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h10v10H3zM13 9h3.5l3.5 3.5V16h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/><path d="M5 3.5h6M3 3.5h.01"/></svg></span>
+                                <div>
+                                    <h3>
+                                        Entrega rápida
+                                    </h3>
+                                    <p>
+                                        Receba em casa com agilidade e segurança.
+                                    </p>
+                                </div>
+                            </article>
+                            <article>
+                                <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M15 8.7c-.7-.7-1.7-1.1-2.8-1.1-1.7 0-3 1-3 2.3 0 3.4 6 1.6 6 4.7 0 1.3-1.3 2.2-3.1 2.2-1.3 0-2.5-.4-3.3-1.2M12 5.7v12.6"/></svg></span>
+                                <div>
+                                    <h3>
+                                        Preço justo
+                                    </h3>
+                                    <p>
+                                        Compare preços e economize sempre.
+                                    </p>
+                                </div>
+                            </article>
+                            <article>
+                                <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 13v-2a8 8 0 0 1 16 0v2"/><path d="M6 12H4.8A1.8 1.8 0 0 0 3 13.8v2.4A1.8 1.8 0 0 0 4.8 18H7v-6ZM18 12h1.2a1.8 1.8 0 0 1 1.8 1.8v2.4a1.8 1.8 0 0 1-1.8 1.8H17v-6Z"/><path d="M17 18c-1 2-2.7 2.5-5 2.5"/><circle cx="10.5" cy="20.5" r="1"/></svg></span>
+                                <div>
+                                    <h3>
+                                        Suporte humanizado
+                                    </h3>
+                                    <p>
+                                        Estamos aqui para te ajudar sempre.
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="media-card reveal">
+                        <img src="img/benefits-meat-clean-v2.png" alt="Cortes bovinos frescos e selecionados">
+                        <aside class="quality-card" aria-label="Compromisso com a qualidade">
+                            <img src="img/simbolo-vr.svg" alt="" aria-hidden="true">
+                            <p>
+                                Carne boa
+                                <br>
+                                é na origem.
+                                <br>
+                                <strong>Confiança em
+                                <br>
+                                cada detalhe.</strong>
+                            </p>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+            <!-- DEPOIMENTOS E PARCEIROS -->
+            <section class="section section-soft" aria-labelledby="depoimentos-title">
+                <div class="container">
+                    <div class="section-heading centered reveal">
+                        <h2 id="depoimentos-title">
+                            A <em>confiança</em> de quem já usa
+                        </h2>
+                    </div>
+                    <div class="testimonial-grid">
+                        <article class="quote-card reveal">
+                            <div class="quote-author">
+                                <div class="avatar">
+                                    <img src="img/dona_de_casa.png" alt="Mariana Silva">
+                                </div>
+                                <div>
+                                    <strong>Mariana Silva</strong><span>Belo Horizonte, MG</span>
+                                </div>
+                            </div>
+                            <p>
+                                “Facilitou muito meu dia a dia! Carnes sempre frescas e entrega super rápida.”
+                            </p>
+                        </article>
+                        <article class="quote-card reveal">
+                            <div class="quote-author">
+                                <div class="avatar">
+                                    <img src="img/acougueiro.png" alt="João Pereira">
+                                </div>
+                                <div>
+                                    <strong>João Pereira</strong><span>Contagem, MG</span>
+                                </div>
+                            </div>
+                            <p>
+                                “Os melhores açougues em um só lugar. Preços justos e muita qualidade!”
+                            </p>
+                        </article>
+                        <article class="quote-card reveal">
+                            <div class="quote-author">
+                                <div class="avatar">
+                                    <img src="img/fundo_acougueiro.png" alt="Carlos Almeida">
+                                </div>
+                                <div>
+                                    <strong>Carlos Almeida</strong><span>Betim, MG</span>
+                                </div>
+                            </div>
+                            <p>
+                                “Como açougueiro, o app trouxe muito mais visibilidade e pedidos para meu negócio.”
+                            </p>
+                        </article>
+                        <article class="quote-card reveal">
+                            <div class="quote-author">
+                                <div class="avatar">
+                                    <img src="img/entregador_sem_fundo.png" alt="Lucas Martins">
+                                </div>
+                                <div>
+                                    <strong>Lucas Martins</strong><span>Entregador parceiro</span>
+                                </div>
+                            </div>
+                            <p>
+                                “Ótima plataforma para nós entregadores. Mais corridas e melhores ganhos!”
+                            </p>
+                        </article>
+                    </div>
+                    <p class="partner-title reveal">
+                        Açougues parceiros
+                    </p>
+                    <div class="partner-wordmarks reveal" aria-label="Açougues parceiros">
+                        <span class="partner-logo"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8c2 0 3-1 4-3M20 8c-2 0-3-1-4-3M7 8c1.5 1 2.8 1.5 5 1.5S15.5 9 17 8l-1 8-4 3-4-3Z"/><path d="M9 13h.01M15 13h.01M10 16h4"/></svg></i><b>AÇOUGUE <em>BOI NOBRE</em></b></span><span class="partner-logo"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5c0 4.8 3.1 8.1 7.5 10 4.4-1.9 7.5-5.2 7.5-10V6Z"/><path d="M8 12h8M12 8v8"/></svg></i><b>Casa de Carnes <em>SÃO JOÃO</em></b></span><span class="partner-logo"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m4 9 3 3 5-7 5 7 3-3-2 9H6Z"/><path d="M6 18h12"/></svg></i><b><em>PRIME BEEF</em><small>CARNES ESPECIAIS</small></b></span><span class="partner-logo"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20 19 6M14 5l5 1 1 5-3 3-6-6Z"/><path d="m5 16 3 3-2 2-3-3Z"/></svg></i><b>AÇOUGUE <em>SANTA LÚCIA</em></b></span><span class="partner-logo"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 2.3 4.7 5.2.8-3.8 3.7.9 5.3-4.6-2.5-4.6 2.5.9-5.3-3.8-3.7 5.2-.8Z"/></svg></i><b><em>OURO BRANCO</em><small>CARNES</small></b></span><span class="partner-logo"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m4 9 2-4h12l2 4M5 9v10h14V9M3 9h18M9 19v-5h6v5"/></svg></i><b><em>BOM CORTE</em><small>AÇOUGUE</small></b></span>
+                    </div>
+                </div>
+            </section>
+            <!-- CONTEUDOS E BLOG -->
+            <section class="section editorial-section" aria-labelledby="conteudos-title">
+                <div class="container">
+                    <div class="section-heading heading-row reveal">
+                        <div>
+                            <h2 id="conteudos-title">
+                                Dicas, <em>receitas</em> e muito mais
+                            </h2>
+                        </div>
+                        <a class="button button-outline" href="page-blog.html">
+                            Ver todas as novidades <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                    <div class="blog-grid">
+                        <article class="post-card reveal" data-category="receitas churrasco">
+                            <a href="page-blog.html">
+                                <img src="img/blog-picanha.png" alt="Picanha na brasa">
+                            </a>
+                            <div>
+                                <span class="post-tag">Receitas</span>
+                                <h3>
+                                    Picanha na brasa: guia completo
+                                </h3>
+                                <p>
+                                    Os pontos essenciais para acertar no preparo.
+                                </p>
+                                <a class="text-link" href="page-blog.html">
+                                    Ler matéria →
+                                </a>
+                            </div>
+                        </article>
+                        <article class="post-card reveal" data-category="dicas">
+                            <a href="page-blog.html">
+                                <img src="img/blog-cortes.png" alt="Cortes bovinos">
+                            </a>
+                            <div>
+                                <span class="post-tag">Dicas</span>
+                                <h3>
+                                    Guia dos principais cortes bovinos
+                                </h3>
+                                <p>
+                                    Conheça cada corte e escolha com confiança.
+                                </p>
+                                <a class="text-link" href="page-blog.html">
+                                    Ler matéria →
+                                </a>
+                            </div>
+                        </article>
+                        <article class="post-card reveal" data-category="receitas churrasco">
+                            <a href="page-blog.html">
+                                <img src="img/blog-costela.png" alt="Costela assada">
+                            </a>
+                            <div>
+                                <span class="post-tag">Receitas</span>
+                                <h3>
+                                    Três formas incríveis de fazer costela
+                                </h3>
+                                <p>
+                                    Receitas práticas para reunir todo mundo.
+                                </p>
+                                <a class="text-link" href="page-blog.html">
+                                    Ler matéria →
+                                </a>
+                            </div>
+                        </article>
+                        <article class="post-card reveal" data-category="dicas churrasco">
+                            <a href="page-blog.html">
+                                <img src="img/blog-churrasco.png" alt="Hambúrguer artesanal">
+                            </a>
+                            <div>
+                                <span class="post-tag">Dicas</span>
+                                <h3>
+                                    Como escolher a carne perfeita
+                                </h3>
+                                <p>
+                                    Dicas para acertar nas compras e no preparo.
+                                </p>
+                                <a class="text-link" href="page-blog.html">
+                                    Ler matéria →
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <!-- CHAMADA PARA O APLICATIVO -->
+            <section class="section cta-section" aria-labelledby="cta-app-title">
+                <div class="container">
+                    <div class="cta-card reveal">
+                        <img class="cta-phones" src="img/hero-phones-layer-v2.png" alt="Aplicativo Uai Sôugue em dois celulares">
+                        <div class="cta-copy">
+                            <h2 id="cta-app-title">
+                                <strong>Baixe o app Uai Sôugue</strong>
+                                <br>
+                                e transforme sua experiência
+                                <br>
+                                com carnes.
+                            </h2>
+                        </div>
+                        <div class="cta-stores">
+                            <span>Disponível em:</span>
+                            <div class="store-links">
+                                <a href="#" aria-label="Baixar no Google Play">
+                                    <img src="img/googleplay.png" alt="Google Play">
+                                </a>
+                                <a href="#" aria-label="Baixar na App Store">
+                                    <img src="img/appstore.png" alt="App Store">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- RODAPE -->
+        <footer class="site-footer">
+            <div class="container footer-grid footer-grid-home">
+                <div class="footer-brand">
+                    <img src="img/LOGO 3 VR.svg" alt="Uai Sôugue">
+                    <p>
+                        Conectamos os melhores açougues, entregadores e clientes para transformar a experiência de comprar carne.
+                    </p>
+                    <nav class="footer-social" aria-label="Redes sociais">
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3.5" y="3.5" width="17" height="17" rx="5"/>
+                            <circle cx="12" cy="12" r="4"/><circle class="social-dot" cx="17.5" cy="6.7" r="1"/></svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="social-fill" d="M13.7 21v-8h2.8l.5-3h-3.3V8.1c0-.9.3-1.6 1.7-1.6h1.8V3.8c-.8-.1-1.6-.2-2.4-.2-2.5 0-4.2 1.5-4.2 4.3V10H8v3h2.6v8h3.1Z"/></svg>
+                        </a>
+                        <a href="#" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L4 20l1.1-4a8.2 8.2 0 1 1 15.1-4.3Z"/><path d="M9 7.8c.3-.3.6-.3.8.1l1 2c.1.3.1.5-.2.8l-.7.7c.8 1.6 2 2.7 3.7 3.4l.7-.8c.2-.3.5-.3.8-.2l1.9.9c.4.2.4.5.2.8-.5.9-1.4 1.5-2.4 1.4-3.9-.4-7.4-3.7-7.8-7.6-.1-.6.4-1.2 1-1.5Z"/></svg>
+                        </a>
+                    </nav>
+                </div>
+                <nav class="footer-column" aria-labelledby="footer-solucoes-title">
+                    <h3 id="footer-solucoes-title">
+                        Soluções
+                    </h3>
+                    <a href="page-para-voce.html">
+                        Para você
+                    </a>
+                    <a href="page-parceiros.html">
+                        Para açougues
+                    </a>
+                    <a href="page-entregadores.html">
+                        Para entregadores
+                    </a>
+                    <a href="#como-funciona">
+                        Como funciona
+                    </a>
+                </nav>
+                <nav class="footer-column" aria-labelledby="footer-empresa-title">
+                    <h3 id="footer-empresa-title">
+                        Empresa
+                    </h3>
+                    <a href="#">
+                        Trabalhe conosco
+                    </a>
+                    <a href="#">
+                        Seja parceiro
+                    </a>
+                    <a href="mailto:contato@uaisougue.com.br">
+                        Contato
+                    </a>
+                </nav>
+                <nav class="footer-column" aria-labelledby="footer-suporte-title">
+                    <h3 id="footer-suporte-title">
+                        Suporte
+                    </h3>
+                    <a href="#">
+                        Central de ajuda
+                    </a>
+                    <a href="#">
+                        Fale conosco
+                    </a>
+                    <a href="#">
+                        Privacidade
+                    </a>
+                    <a href="#">
+                        Termos de uso
+                    </a>
+                </nav>
+                <section class="footer-column" aria-labelledby="footer-app-title">
+                    <h3 id="footer-app-title">
+                        Baixe nosso app
+                    </h3>
+                    <div class="footer-stores">
+                        <img src="img/googleplay.png" alt="Google Play">
+                        <img src="img/appstore.png" alt="App Store">
+                    </div>
+                </section>
+            </div>
+            <div class="container footer-bottom">
+                <span>© 2026 Uai Sôugue — delivery de carne. Todos os direitos reservados.</span>
+            </div>
+        </footer>
+    </body>
+</html>
